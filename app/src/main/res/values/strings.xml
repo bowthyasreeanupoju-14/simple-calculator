@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">simple Calculator</string>
+    <string name="error_divide_by_zero">Cannot divide by zero</string>
+    <string name="error_invalid_input">Please enter valid numbers</string>
+    <string name="label_first_number">Enter first number:</string>
+    <string name="label_second_number">Enter second number:</string>
+    <string name="hint_zero">0</string>
+    <string name="btn_add">+</string>
+    <string name="btn_sub">-</string>
+    <string name="btn_mul">*</string>
+    <string name="btn_div">/</string>
+    <string name="label_result">Result:</string>
+    <string name="hint_result">Result will appear here</string>
+</resources>
